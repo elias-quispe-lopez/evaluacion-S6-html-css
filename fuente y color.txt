@@ -1,0 +1,9 @@
+$fuente_principal: 'Roboto', sans-serif;
+
+// Colores
+$primario: #e8505b;rojo
+$secundario: #455a64;plomo
+$negro: #000;
+$blanco: #ffffff;
+$grisClaro: #eceeef;
+

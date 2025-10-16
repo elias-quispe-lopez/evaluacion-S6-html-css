@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+
+}
+
+img {
+  width: 100%;
+}
+
+/* CONTENEDOR */
+.contenedor {
+  max-width: 880px;
+  margin: 40px auto 0;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.logo img {
+  width: 230px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000;
+  margin-right: 15px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.button {
+  background-color: #e8505b;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+/* BUSQUEDA */
+.busqueda {
+  color: #ffffff;
+  max-width: 880px;/* para todos */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.busqueda_izq {
+  background-color: #e8505b;
+  padding: 30px;
+  width: 440px;
+}
+
+.busqueda_izq h2 {
+  margin:  35px 15px 70px;
+  font-size: 26px;
+  text-align: center;
+}
+
+.busqueda_izq form {
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.busqueda_izq input {
+  display: flex;
+  flex-direction: column;
+  border-radius: 3px;
+}
+
+.opciones {
+  width: 380px;
+  padding: 6px;
+}
+
+.busqueda button {
+  background-color: #455a64;
+  color: #ffffff;
+  margin-top: 12px;
+  border: none;
+  width: 380px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.busqueda_der {
+  margin-top: 40px;
+}
+
+/* FUNCIONA */
+.funciona {
+  text-align: center;
+  margin-top: 30px;
+  padding: 50px;
+  background: #e8505b;
+  color: #ffffff;
+}
+
+.pasos {
+  margin-top: 30px;
+  max-width: 880px;/* para todos */
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+/* TESTIMONIALES */
+.testimoniales {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.testimoniales h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #455a64;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.box {
+  background-color: #455a64;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.box img {
+  width: 75px;
+}
+
+/* RESTAURANTES */
+.rest_favoritos {
+  text-align: center;
+  background-color:gainsboro;
+  padding: 10px;
+  color: #455a64;
+  max-width: 880px;
+  margin: 30px auto;
+}
+
+.rest_favoritos h2 {
+  margin: 40px auto;
+}
+
+.card_rest {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.card_rest_par {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  background-color: #ffffff;
+  margin: 13px;
+  height: 200px;
+  text-align: left;
+  padding: 20px;
+  align-items: center;
+  border-radius: 6px;
+}
+
+.card_rest_par img {
+  width: 100px;
+  margin-right: 20px;
+}
+
+.card_rest_par h4 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #e8505b;
+  margin-top: 5px;
+  margin-bottom: 16px;
+}
+
+.card_rest_par p {
+  font-size: 11px;
+  line-height: 15px;
+}
+
+/* GANA DINERO */
+.gana_dinero {
+  background-color: #ffffff;
+  color: #455a64;
+  text-align: center;
+  max-width: 880px;
+}
+
+.gana_dinero h2 {
+  margin: 30px auto;
+}
+
+.app_comida {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+  text-align: left;
+}
+
+.app_comida button {
+  background-color: #e8505b;
+  color: #ffffff;
+  border: none;
+  padding: 10px 30px;
+  margin-top: 20px;
+  border-radius: 6px;
+}
+
+/* PIE DE PAGINA */
+footer {
+  background-color: #455a64;
+  color:  #ffffff;
+  text-align: left;
+  max-width: 880px;
+  margin-top: 30px;
+}
+
+.pie_pagina {
+  background: #455a64;
+  color: #ffffff;
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+  padding: 40px 20px;
+}
+
+footer h3 {
+  margin-bottom: 10px;
+}
+
+footer ul {
+  list-style: none;
+}
+
+footer a {
+  color: #ddd;
+  text-decoration: none;
+}
+
+.derechos {
+  background-color: #e8505b;
+  color: #ffffff;
+  padding: 15px;
+  align-items: center;
+  text-align: center;
+  
+}
